@@ -1,0 +1,89 @@
+2026-12-07 17:15:44,045 WARNING Products row 25 product_id Repeated ID or item code
+2026-12-07 17:15:44,045 WARNING Products row 35 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 154 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 253 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 438 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 442 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 445 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 452 product_id Repeated ID or item code
+2026-12-07 17:15:44,046 WARNING Products row 455 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 456 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 458 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 468 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 616 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 617 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 776 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 781 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 786 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 788 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 790 product_id Repeated ID or item code
+2026-12-07 17:15:44,047 WARNING Products row 791 product_id Repeated ID or item code
+2026-12-07 17:15:44,048 WARNING Products row 793 product_id Repeated ID or item code
+2026-12-07 17:15:44,048 WARNING Products row 795 Name / unit Missing name or unsupported pack
+2026-12-07 17:15:44,048 WARNING Products row 811 product_id Repeated ID or item code
+2026-12-07 17:15:44,048 INFO Row 2 Cauliflower, 1 pc | Unmatched | Skipped
+2026-12-07 17:15:44,048 DEBUG Candidates [(94, 58.33, ''), (517, 53.85, 'Pack mismatch (1 Piece vs 250 gm), Different variant'), (518, 53.85, 'Pack mismatch (1 Piece vs 500 gm), Different variant')]
+2026-12-07 17:15:44,048 WARNING Product Orders row 2 Product name No sufficiently similar catalogue name
+2026-12-07 17:15:44,048 INFO Row 3 Palak | Matched | Full
+2026-12-07 17:15:44,048 DEBUG Candidates [(89, 100, ''), (522, 54.55, 'Pack mismatch (1 Bundle vs 1 Piece)'), (759, 51.96, 'Different variant')]
+2026-12-07 17:15:44,048 INFO Row 4 Yellow Capsicum | Matched | Partial
+2026-12-07 17:15:44,048 DEBUG Candidates [(517, 100, ''), (518, 100, 'Pack mismatch (0.25 kg vs 500 gm)'), (515, 59.01, 'Different variant')]
+2026-12-07 17:15:44,049 WARNING Product Orders row 4 Delivered Qnty Confirm stock basis before converting delivery to packs
+2026-12-07 17:15:44,049 INFO Row 5 Lettuce Green | Unmatched | Skipped
+2026-12-07 17:15:44,049 DEBUG Candidates [(391, 50.83, 'Pack mismatch (1 Bundle vs 250 gm)'), (429, 50.83, 'Pack mismatch (1 Bundle vs 250 gm)')]
+2026-12-07 17:15:44,049 WARNING Product Orders row 5 Product name No sufficiently similar catalogue name
+2026-12-07 17:15:44,049 INFO Row 6 Mint Leaves | Unmatched | Skipped
+2026-12-07 17:15:44,049 DEBUG Candidates [(610, 50.0, 'Pack mismatch (1 Bundle vs 1 kg)')]
+2026-12-07 17:15:44,049 WARNING Product Orders row 6 Product name No sufficiently similar catalogue name
+2026-12-07 17:15:44,049 INFO Row 7 Raw Banana | Matched | Full
+2026-12-07 17:15:44,050 DEBUG Candidates [(527, 100, ''), (94, 70.38, 'Different variant'), (20, 60.87, 'Pack mismatch (1 Piece vs 500 gm), Different variant')]
+2026-12-07 17:15:44,050 INFO Row 8 Papaya | Ambiguous | Skipped
+2026-12-07 17:15:44,050 DEBUG Candidates [(522, 100, 'Pack mismatch (1 kg vs 1 Piece)'), (89, 54.55, 'Pack mismatch (1 kg vs 1 Bundle)')]
+2026-12-07 17:15:44,050 WARNING Product Orders row 8 Product name Pack mismatch (1 kg vs 1 Piece)
+2026-12-07 17:15:44,050 INFO Row 9 Beetroot Ooty | Unmatched | Skipped
+2026-12-07 17:15:44,050 DEBUG Candidates []
+2026-12-07 17:15:44,050 WARNING Product Orders row 9 Product name No sufficiently similar catalogue name
+2026-12-07 17:15:44,050 INFO Row 10 Rose Apple | Ambiguous | Skipped
+2026-12-07 17:15:44,051 DEBUG Candidates [(68, 100, 'Pack mismatch (0.25 kg vs 500 gm)'), (69, 100, 'Pack mismatch (0.25 kg vs 1 kg)'), (668, 57.81, 'Pack mismatch (0.25 kg vs 500 gm)')]
+2026-12-07 17:15:44,051 WARNING Product Orders row 10 Product name Pack mismatch (0.25 kg vs 500 gm)
+2026-12-07 17:15:45,915 INFO Verified Applied. {'G89': Decimal('1035'), 'E517': Decimal('55'), 'F517': Decimal('55'), 'E527': Decimal('21'), 'G527': Decimal('5')}
+2026-12-07 17:17:01,803 WARNING Products row 25 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 35 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 154 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 253 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 438 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 442 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 445 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 452 product_id Repeated ID or item code
+2026-12-07 17:17:01,804 WARNING Products row 455 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 456 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 458 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 468 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 616 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 617 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 776 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 781 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 786 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 788 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 790 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 791 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 793 product_id Repeated ID or item code
+2026-12-07 17:17:01,805 WARNING Products row 795 Name / unit Missing name or unsupported pack
+2026-12-07 17:17:01,805 WARNING Products row 811 product_id Repeated ID or item code
+2026-12-07 17:17:01,806 INFO Row 2 Cauliflower, 1 pc | Unmatched | Skipped
+2026-12-07 17:17:01,806 WARNING Product Orders row 2 Product name No sufficiently similar catalogue name
+2026-12-07 17:17:01,806 INFO Row 3 Palak | Matched | Full
+2026-12-07 17:17:01,806 INFO Row 4 Yellow Capsicum | Matched | Partial
+2026-12-07 17:17:01,806 WARNING Product Orders row 4 Delivered Qnty Confirm stock basis before converting delivery to packs
+2026-12-07 17:17:01,806 INFO Row 5 Lettuce Green | Unmatched | Skipped
+2026-12-07 17:17:01,806 WARNING Product Orders row 5 Product name No sufficiently similar catalogue name
+2026-12-07 17:17:01,806 INFO Row 6 Mint Leaves | Unmatched | Skipped
+2026-12-07 17:17:01,806 WARNING Product Orders row 6 Product name No sufficiently similar catalogue name
+2026-12-07 17:17:01,806 INFO Row 7 Raw Banana | Matched | Full
+2026-12-07 17:17:01,806 INFO Row 8 Papaya | Ambiguous | Skipped
+2026-12-07 17:17:01,806 WARNING Product Orders row 8 Product name Pack mismatch (1 kg vs 1 Piece)
+2026-12-07 17:17:01,807 INFO Row 9 Beetroot Ooty | Unmatched | Skipped
+2026-12-07 17:17:01,807 WARNING Product Orders row 9 Product name No sufficiently similar catalogue name
+2026-12-07 17:17:01,807 INFO Row 10 Rose Apple | Ambiguous | Skipped
+2026-12-07 17:17:01,807 WARNING Product Orders row 10 Product name Pack mismatch (0.25 kg vs 500 gm)
+2026-12-07 17:17:03,392 INFO Verified Applied. {'G89': Decimal('1035'), 'E517': Decimal('55'), 'F517': Decimal('55'), 'E527': Decimal('21'), 'G527': Decimal('5')}

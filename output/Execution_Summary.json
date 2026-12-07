@@ -1,0 +1,40 @@
+{
+  "Mode": "Applied",
+  "Catalogue records": 814,
+  "Farmer records": 9,
+  "Matched": 3,
+  "Ambiguous": 2,
+  "Unmatched": 4,
+  "Invalid": 0,
+  "Conflict": 0,
+  "Rejected": 0,
+  "Skipped": 0,
+  "Unique products changed": 3,
+  "Changed cells": 5,
+  "Identifier matches": 0,
+  "Exact matches": 0,
+  "Normalized matches": 0,
+  "Alias matches": 3,
+  "Fuzzy matches": 0,
+  "Manual matches": 0,
+  "Full updates": 2,
+  "Partial updates": 1,
+  "Skipped updates": 6,
+  "Accepted delivery": {
+    "Bundle": "45",
+    "Piece": "4"
+  },
+  "Held delivery": {
+    "Piece": "4",
+    "kg": "10.5",
+    "Bundle": "4"
+  },
+  "Stock increase": {
+    "1 Bundle": "45",
+    "1 Piece": "4"
+  },
+  "Automatic match rate": "33.3%",
+  "Validation checks passed": 12,
+  "Processing seconds before reports": 0.704,
+  "Elapsed seconds through report verification": 1.921
+}

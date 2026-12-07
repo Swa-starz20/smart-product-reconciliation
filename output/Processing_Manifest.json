@@ -1,0 +1,90 @@
+{
+  "product_sha256": "d64c1f3e4852119968ab7f14498a76d355ac279852916fce42055469f24a9880",
+  "farmer_sha256": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87",
+  "batch": "79d385b65fe261b62da961c993688cec88844d34f7a98872a7d073f8ae2acd70",
+  "sheets": [
+    "Products",
+    "Product Orders"
+  ],
+  "headers": [
+    1,
+    1
+  ],
+  "edited_cells": {
+    "G89": "1035",
+    "E517": "55",
+    "F517": "55",
+    "E527": "21",
+    "G527": "5"
+  },
+  "decisions": {},
+  "notes": {},
+  "config": {
+    "product": {
+      "name": "parent_product_name",
+      "id": "product_id",
+      "sku": "item_code",
+      "price": "price",
+      "mrp": "mrp_price",
+      "stock": "stock",
+      "unit": "unit",
+      "pack": "quantity",
+      "variant": "child_product_name",
+      "category": "Sub-category",
+      "brand": "Brand"
+    },
+    "farmer": {
+      "name": "Product name",
+      "category": "Product Category",
+      "qty": "Delivered Qnty",
+      "unit": "Unit",
+      "pack": "Pack Size",
+      "price": "Sale Price",
+      "mrp": "MRP"
+    },
+    "auto": 92,
+    "review": 75,
+    "margin": 7,
+    "aliases": "aliases.json",
+    "stock_basis": "single",
+    "variants": [
+      "red",
+      "green",
+      "yellow",
+      "black",
+      "white",
+      "raw",
+      "ripe",
+      "baby",
+      "large",
+      "small",
+      "organic",
+      "sweet",
+      "dried",
+      "powder",
+      "oil",
+      "fresh",
+      "salted",
+      "unsalted",
+      "premium"
+    ],
+    "lookup": {
+      "palak spinach natural": "palak",
+      "spinach": "palak",
+      "raw banana for curry natural": "raw banana",
+      "yellow capsicum natural": "yellow capsicum",
+      "rose apple panneer natural": "rose apple",
+      "bananas": "banana",
+      "apples": "apple",
+      "leaves": "leaf",
+      "tomatoes": "tomato",
+      "potatoes": "potato",
+      "capsicums": "capsicum"
+    }
+  },
+  "outputs": {
+    "Manual_Review_Template.xlsx": "6a4383efb035ec05dff7c0fa695981682805a1fca6cd7c0a5ee9feb8f9f85354",
+    "Reconciliation_Report.xlsx": "35cd727d59371d51d6dc0c8e0b87f902f1c7a9e09771f5eb51edf6b913fef566",
+    "Updated_Product_Details.xlsx": "271a9bd647a717054e437c9647af61553a7744afdbc8ecad0fdbdeb68ff5a3e4"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "product": {
+    "name": "parent_product_name",
+    "id": "product_id",
+    "sku": "item_code",
+    "price": "price",
+    "mrp": "mrp_price",
+    "stock": "stock",
+    "unit": "unit",
+    "pack": "quantity",
+    "variant": "child_product_name",
+    "category": "Sub-category",
+    "brand": "Brand"
+  },
+  "farmer": {
+    "name": "Product name",
+    "category": "Product Category",
+    "qty": "Delivered Qnty",
+    "unit": "Unit",
+    "pack": "Pack Size",
+    "price": "Sale Price",
+    "mrp": "MRP"
+  },
+  "auto": 92,
+  "review": 75,
+  "margin": 7,
+  "aliases": "aliases.json",
+  "stock_basis": "single",
+  "variants": [
+    "red",
+    "green",
+    "yellow",
+    "black",
+    "white",
+    "raw",
+    "ripe",
+    "baby",
+    "large",
+    "small",
+    "organic",
+    "sweet",
+    "dried",
+    "powder",
+    "oil",
+    "fresh",
+    "salted",
+    "unsalted",
+    "premium"
+  ]
+}
